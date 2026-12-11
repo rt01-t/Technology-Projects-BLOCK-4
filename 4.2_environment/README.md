@@ -43,7 +43,6 @@ Google Cloud provides a Carbon Footprint tool that shows both LB and MB emission
 <img width="886" height="675" alt="image" src="https://github.com/user-attachments/assets/c869d3ce-2d2f-43d6-9945-ebb52d0fbb04" />
 
 ### 2.3 Risks & trade‑offs (grid & water) (≈1 paragraph)
-*Discuss siting/latency vs. carbon trade‑offs and **water** considerations (evaporative vs air/refrigerant cooling; potential **peak‑day water spikes**). Cite at least **two** sources here.*
 
 Google must balance electricity availability, carbon emissions, water consumption and network performance when choosing data-centre locations. Locating data centres in regions with cleaner electricity can reduce carbon emissions, but these locations may be further away from customers, increasing latency and network costs.
 Water is another important consideration. Evaporative cooling can reduce electricity consumption but uses water through evaporation. Air-based cooling generally reduces direct water consumption but may require additional electricity, particularly in hot weather. The International Energy Agency identifies water consumption and electricity demand as important challenges for expanding data-centre infrastructure. 
@@ -54,7 +53,7 @@ Google's 2026 Environmental Report also highlights the importance of considering
 ## 3) Case B — Digital platform: Netflix
 
 ### 3.1 What’s public (policies, metrics)
-*Summarise what the platform or its parent company reports about energy/carbon (by scope where applicable) and any relevant targets or initiatives. Use concrete numbers where possible and cite.*
+
 
 Netflix publishes an annual Environmental, Social and Governance (ESG) Report explaining its carbon emissions, environmental targets and sustainability initiatives.
 Its 2025 report provides the following figures:
@@ -69,7 +68,7 @@ Netflix also reports that its streaming infrastructure represents a relatively s
 <img width="1529" height="860" alt="image" src="https://github.com/user-attachments/assets/66e64c53-2888-4338-8d8d-c3dfac307c2d" />
 
 ### 3.2 Operational realities & carbon‑aware opportunities (≈1 paragraph)
-*Identify the dominant workloads (e.g., video streaming vs. AI inference) and describe **one** realistic way to reduce LB emissions **without harming user experience** (e.g., time‑shifting non‑urgent batch work, region choice for background analytics, demand‑shaping during dirty hours). Cite at least one supporting source.*
+
 
 Netflix mainly operates as a video-streaming platform, delivereing films and television programmes to millions of viewers. Its services depend on data storage, cloud computing, video encoding and content delivery networks.
 One practical opportunity is to schedule non-urgent computing activities, such as vibe encoding, software testing anmd background data analysis, during periods when electricity grids have lower carbon intensity. Netflix uses its Open Connect content delivery network to store content closer to viewers. This reduces the distance data must travel and supports efficient content delivery. Improving video encoding and bitrate efficiency also reduce unnecessary data transmission while maintaining good picture quality.
@@ -77,7 +76,6 @@ These improvements could help reduce energy consumoption without negatively affe
 <img width="1464" height="860" alt="image" src="https://github.com/user-attachments/assets/c57b33d3-7da0-414f-b85a-69acb1431e92" />
 
 ### 3.3 Water awareness (3–5 sentences)
-*If the platform operates first‑party data centres (or relies heavily on hyperscalers in water‑stressed regions), note potential WUE/peak‑day implications. If no data is available, state that and explain what should be reported.*
 
 
 Netflix does not publish a separate global Water Usage Effectiveness(WUE) figure for its streaming infrastructure in its 2025 ESG Report. Its digital services depend on data centres and content delivery infrastructures, including third-party providers.
@@ -86,21 +84,15 @@ Netflix should work with its infrastructure providers to understand the water fo
 <img width="700" height="409" alt="image" src="https://github.com/user-attachments/assets/2ebc2e78-1182-4e90-b1ff-b8062dd00470" />
 
 ## 4) Two concrete recommendations (≈150–200 words total)
-- **For the operator**: *Write 2–4 sentences. Make it specific, feasible this year (e.g., expand region‑level LB transparency; heat‑reuse; publish WUE and peak‑day capacity; carbon‑aware job slots).*
-- Recommendation for google 
+- **For the operator**: google 
 Google should increase the availability of clean electricity in regions where its data centres operate. It should also expand regional reporting of location-based emissions and water consumption, including peak-day demand. These improvements would help engineers choose cleaner locations, schedule computing workloads more efficiently and reduce pressure on local water resources.
 .<img width="1289" height="860" alt="image" src="https://github.com/user-attachments/assets/c5ca4f48-1d1c-4bb3-8f0a-e6935ea95911" />
 
-- **For the platform**: *Write 2–4 sentences. Example themes: default carbon‑aware scheduling for non‑urgent tasks; nudge background jobs to low‑carbon regions; lightweight formats/bitrates at no QoE loss; publish more granular impact data.*
-
----Recommendation for Netflix
+- **For the platform**: Netflix
 Netflix should introduce more carbon-aware scheduling for non-urgent computing activities, including video encoding, testing and background data analysis. These activities should be moved towards periods and regions with lower location-based electricity emissions, provided that streaming quality and performance are maintained. Netflix should also publish more detailed information about the water impact of its third-party data-centre infrastructure
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/0134c86b-2ea1-4473-a1cd-4021aa83d2db" />
 
 ## References (numbered list with links)
-*List every source you cited, as a numbered list. Use direct links to official reports or reputable analyses. Example:*  
-1. *Organisation/Report title (Year).* [Link](https://example.org)  
-2. *Provider tool or dashboard doc.* [Link](https://example.org)
 
  1. Google (2026). 2026 Environmental Report – Greenhouse Gas Emissions and Environmental Metrics.
 Google 2026 Environmental Report
