@@ -61,6 +61,8 @@ Scope 1 emissions: 38,379 metric tonnes of CO₂e in 2025, mainly from direct fu
 Scope 2 emissions (market-based): 160 metric tonnes of CO₂e in 2025. 
 Scope 2 emissions (location-based): 41,284 metric tonnes of CO₂e in 2025. 
 Scope 3 emissions: 1,053,697 metric tonnes of CO₂e in 2025, mainly associated with indirect business activities and its supply chain.
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e1e48f1c-879e-42a3-b9ff-9d5025908743" />
+
 Total market-based emissions: Approximately 1,092,236 metric tonnes of CO₂e in 2025. 
 Renewable electricity: 
 Climate target: Netflix aims to reduce its emissions by approximately half by 2030 and support global net-zero goals by addressing remaining emissions. 
