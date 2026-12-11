@@ -36,6 +36,7 @@ Google also signed agreements for more than 12 GW of additional clean energy in 
 
 ### 2.2 LB vs MB in practice (2–4 sentences)
 *Explain the difference between **location‑based (LB)** and **market‑based (MB)** emissions for electricity, and why LB is the right view for **engineering choices** (region/time). If available, add one sentence referencing your operator’s cloud carbon tooling (e.g., AWS CCFT, Google Carbon Footprint, Azure Carbon Optimisation) and what it shows.*
+
 Location-based (LB) emissions calculate electricity emissions using the average carbon intensity of the local electricity grid. Market-based (MB) emissions take into account contractual electricity purchases, such as renewable energy certificates and clean-energy agreements.
 LB is important for engineering decisions because it shows the emissions associated with the actual electricity grid supplying a data centre. Engineers can use this information to choose lower-carbon regions and schedule flexible computing activities when electricity is cleaner.
 Google Cloud provides a Carbon Footprint tool that shows both LB and MB emissions. It allows customers to examine emissions by project, product, region and month, helping organisations understand and reduce their cloud-related carbon footprint. 
@@ -54,6 +55,7 @@ Google's 2026 Environmental Report also highlights the importance of considering
 
 ### 3.1 What’s public (policies, metrics)
 *Summarise what the platform or its parent company reports about energy/carbon (by scope where applicable) and any relevant targets or initiatives. Use concrete numbers where possible and cite.*
+
 Netflix publishes an annual Environmental, Social and Governance (ESG) Report explaining its carbon emissions, environmental targets and sustainability initiatives.
 Its 2025 report provides the following figures:
 Scope 1 emissions: 38,379 metric tonnes of CO₂e in 2025, mainly from direct fuel consumption.
@@ -68,6 +70,7 @@ Netflix also reports that its streaming infrastructure represents a relatively s
 
 ### 3.2 Operational realities & carbon‑aware opportunities (≈1 paragraph)
 *Identify the dominant workloads (e.g., video streaming vs. AI inference) and describe **one** realistic way to reduce LB emissions **without harming user experience** (e.g., time‑shifting non‑urgent batch work, region choice for background analytics, demand‑shaping during dirty hours). Cite at least one supporting source.*
+
 Netflix mainly operates as a video-streaming platform, delivereing films and television programmes to millions of viewers. Its services depend on data storage, cloud computing, video encoding and content delivery networks.
 One practical opportunity is to schedule non-urgent computing activities, such as vibe encoding, software testing anmd background data analysis, during periods when electricity grids have lower carbon intensity. Netflix uses its Open Connect content delivery network to store content closer to viewers. This reduces the distance data must travel and supports efficient content delivery. Improving video encoding and bitrate efficiency also reduce unnecessary data transmission while maintaining good picture quality.
 These improvements could help reduce energy consumoption without negatively affecting the viewing experience.
@@ -75,6 +78,8 @@ These improvements could help reduce energy consumoption without negatively affe
 
 ### 3.3 Water awareness (3–5 sentences)
 *If the platform operates first‑party data centres (or relies heavily on hyperscalers in water‑stressed regions), note potential WUE/peak‑day implications. If no data is available, state that and explain what should be reported.*
+
+
 Netflix does not publish a separate global Water Usage Effectiveness(WUE) figure for its streaming infrastructure in its 2025 ESG Report. Its digital services depend on data centres and content delivery infrastructures, including third-party providers.
 Data centre- cooling can require significant amounts of water, particularly in hot and water-stressed regions. Evaporative cooling can reduce electricity consumption but increase direct water consumption.
 Netflix should work with its infrastructure providers to understand the water footprint associated with its digital services. It should also encourage more detailed reporting of regional water consumption, WUE and peak-day water demand. This would improve transparency and help identify environmental risks.
@@ -82,7 +87,7 @@ Netflix should work with its infrastructure providers to understand the water fo
 
 ## 4) Two concrete recommendations (≈150–200 words total)
 - **For the operator**: *Write 2–4 sentences. Make it specific, feasible this year (e.g., expand region‑level LB transparency; heat‑reuse; publish WUE and peak‑day capacity; carbon‑aware job slots).*
-- Rewcommendation for google 
+- Recommendation for google 
 Google should increase the availability of clean electricity in regions where its data centres operate. It should also expand regional reporting of location-based emissions and water consumption, including peak-day demand. These improvements would help engineers choose cleaner locations, schedule computing workloads more efficiently and reduce pressure on local water resources.
 .<img width="1289" height="860" alt="image" src="https://github.com/user-attachments/assets/c5ca4f48-1d1c-4bb3-8f0a-e6935ea95911" />
 
